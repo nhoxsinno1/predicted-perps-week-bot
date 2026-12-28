@@ -1,0 +1,8 @@
+node/state.json
+node/bot.log
+*.key
+.env
+.api-key
+node/config.json
+node/state.json
+node/bot.log

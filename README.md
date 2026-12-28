@@ -1,8 +1,8 @@
 # Predicted Perps Week Bot
 
-![predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)
-![rank](https://make.fun/badge/predicted-perps-week-01/nhoxsinno1/predicted-perps-week-bot/rank.svg)
-![reward](https://make.fun/badge/predicted-perps-week-01/nhoxsinno1/predicted-perps-week-bot/reward.svg)
+[![predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/nhoxsinno1/predicted-perps-week-bot/rank.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/nhoxsinno1/predicted-perps-week-bot/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
 
 A live crypto perpetuals trading bot for the predicted-perps-week-01 race on
 predicted.gg (window until 2027-01-02T23:48Z, markets open 24/7). It trades USD
